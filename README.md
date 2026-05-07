@@ -11,7 +11,7 @@ Mobile-first, optimized for iOS home-screen use. Android should work, though the
 - **Task Inbox** — time-bucketed (Today / This Week / This Month / Backlog), drag-and-drop reordering, assign tasks to household members
 - **Projects** — group tasks under named projects with custom icons and colors
 - **Jerry Log** — pet activity tracker (walks, meals, treats, potty) with a streak counter
-- **Ask Jerry** — An AI assistant that can intelligently answer questions and directly update tasks in the app. If you need to fix the garage door but have no idea how to do so, you can Ask Jerry, and Jerry will give you the instructions AND store those instructions in your "Fix the Garage" task for easy reference. You can also hook up a Google sheet which Ask Jerry can read for extra content - things like:
+- **Ask Jerry** — An AI assistant that can intelligently answer questions and directly update tasks in the app. If you need to fix the garage door but have no idea how to do so, you can Ask Jerry, and Jerry will give you the instructions AND store those instructions in your "Fix the Garage" task for easy reference. You can also hook up a Google sheet which Ask Jerry can read for extra context - things like:
 
   * What kind of car you have (so you can ask what type of oil to use if your check engine light is on, or to recommend a nearby mechanic that specializes in that make)
 
