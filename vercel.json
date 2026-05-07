@@ -1,0 +1,5 @@
+{
+  "framework": "nextjs",
+  "regions": ["iad1"],
+  "ignoreCommand": "bash vercel-ignore-build.sh"
+}
